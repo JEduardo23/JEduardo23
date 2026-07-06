@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hola, soy Jose Eduardo Lincango
 
-<!--
-**JEduardo23/JEduardo23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer
+📍 Quito, Ecuador
 
-Here are some ideas to get you started:
+Me especializo en el desarrollo de aplicaciones web modernas utilizando React, Next.js y Tailwind CSS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente estoy desarrollando:
+
+- 🎓 School-System
+- 🐾 TiendAnimal
+
+## Tecnologías
+
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- Java
+- Spring Boot
+- MySQL
+- MongoDB
+- Git
+
+## Contacto
+
+📧 correo@email.com
+
+LinkedIn
+
+Portafolio
